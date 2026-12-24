@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/atomcalc.org.ico",
     "slug": "atom-calculator",
     "status": "degraded",
-    "uptime": "93.47%",
+    "uptime": "93.46%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "82.41%",
+    "uptimeYear": "82.39%",
     "time": 3532,
     "timeDay": 19601,
     "timeWeek": 19544,
@@ -20,7 +20,7 @@
       "2026-06-18": 194,
       "2026-07-08": 96,
       "2026-09-30": 735,
-      "2026-12-24": 202,
+      "2026-12-24": 289,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -94,10 +94,10 @@
     "slug": "lab-bricks",
     "status": "down",
     "uptime": "90.68%",
-    "uptimeDay": "98.97%",
+    "uptimeDay": "92.88%",
     "uptimeWeek": "56.44%",
     "uptimeMonth": "14.37%",
-    "uptimeYear": "76.25%",
+    "uptimeYear": "76.24%",
     "time": 850,
     "timeDay": 0,
     "timeWeek": 523,
@@ -227,7 +227,7 @@
       "2026-12-20": 40,
       "2026-12-22": 106,
       "2026-12-23": 91,
-      "2026-12-24": 15
+      "2026-12-24": 103
     }
   },
   {
@@ -237,10 +237,10 @@
     "slug": "science-web-services-q-state",
     "status": "down",
     "uptime": "90.67%",
-    "uptimeDay": "99.31%",
+    "uptimeDay": "93.21%",
     "uptimeWeek": "58.48%",
     "uptimeMonth": "14.84%",
-    "uptimeYear": "76.26%",
+    "uptimeYear": "76.24%",
     "time": 802,
     "timeDay": 0,
     "timeWeek": 658,
@@ -370,7 +370,7 @@
       "2026-12-22": 106,
       "2026-12-21": 264,
       "2026-12-23": 86,
-      "2026-12-24": 10
+      "2026-12-24": 98
     }
   },
   {
@@ -380,10 +380,10 @@
     "slug": "research-x3-d",
     "status": "down",
     "uptime": "90.93%",
-    "uptimeDay": "99.64%",
+    "uptimeDay": "93.55%",
     "uptimeWeek": "47.02%",
     "uptimeMonth": "12.20%",
-    "uptimeYear": "76.12%",
+    "uptimeYear": "76.10%",
     "time": 835,
     "timeDay": 0,
     "timeWeek": 1348,
@@ -510,7 +510,7 @@
       "2026-12-20": 30,
       "2026-12-22": 997,
       "2026-12-23": 189,
-      "2026-12-24": 5
+      "2026-12-24": 93
     }
   },
   {
@@ -520,10 +520,10 @@
     "slug": "carte-event",
     "status": "down",
     "uptime": "91.41%",
-    "uptimeDay": "99.98%",
+    "uptimeDay": "93.89%",
     "uptimeWeek": "57.15%",
     "uptimeMonth": "14.53%",
-    "uptimeYear": "76.41%",
+    "uptimeYear": "76.39%",
     "time": 708,
     "timeDay": 0,
     "timeWeek": 521,
@@ -645,7 +645,7 @@
       "2026-12-20": 25,
       "2026-12-22": 107,
       "2026-12-23": 77,
-      "2026-12-24": 0
+      "2026-12-24": 88
     }
   },
   {
@@ -661,7 +661,7 @@
     "uptimeYear": "98.43%",
     "time": 675,
     "timeDay": 366,
-    "timeWeek": 536,
+    "timeWeek": 519,
     "timeMonth": 519,
     "timeYear": 630,
     "dailyMinutesDown": {
