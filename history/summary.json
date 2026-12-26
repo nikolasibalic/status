@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/atomcalc.org.ico",
     "slug": "atom-calculator",
     "status": "degraded",
-    "uptime": "93.29%",
+    "uptime": "93.28%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "81.86%",
+    "uptimeYear": "81.84%",
     "time": 3607,
     "timeDay": 19323,
     "timeWeek": 19575,
@@ -20,7 +20,7 @@
       "2026-06-18": 194,
       "2026-07-08": 96,
       "2026-09-30": 735,
-      "2026-12-26": 188,
+      "2026-12-26": 271,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -96,10 +96,10 @@
     "slug": "lab-bricks",
     "status": "down",
     "uptime": "90.63%",
-    "uptimeDay": "76.37%",
+    "uptimeDay": "70.59%",
     "uptimeWeek": "73.38%",
     "uptimeMonth": "18.27%",
-    "uptimeYear": "76.03%",
+    "uptimeYear": "76.02%",
     "time": 851,
     "timeDay": 412,
     "timeWeek": 493,
@@ -231,7 +231,7 @@
       "2026-12-23": 91,
       "2026-12-24": 788,
       "2026-12-25": 369,
-      "2026-12-26": 15
+      "2026-12-26": 98
     }
   },
   {
@@ -240,11 +240,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/sws.labbricks.com.ico",
     "slug": "science-web-services-q-state",
     "status": "down",
-    "uptime": "90.63%",
-    "uptimeDay": "77.05%",
+    "uptime": "90.62%",
+    "uptimeDay": "71.26%",
     "uptimeWeek": "75.57%",
     "uptimeMonth": "18.77%",
-    "uptimeYear": "76.04%",
+    "uptimeYear": "76.02%",
     "time": 804,
     "timeDay": 554,
     "timeWeek": 626,
@@ -376,7 +376,7 @@
       "2026-12-23": 86,
       "2026-12-24": 778,
       "2026-12-25": 365,
-      "2026-12-26": 10
+      "2026-12-26": 93
     }
   },
   {
@@ -385,11 +385,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/researchx3d.com.ico",
     "slug": "research-x3-d",
     "status": "down",
-    "uptime": "90.88%",
-    "uptimeDay": "77.71%",
+    "uptime": "90.87%",
+    "uptimeDay": "71.93%",
     "uptimeWeek": "64.25%",
     "uptimeMonth": "16.17%",
-    "uptimeYear": "75.90%",
+    "uptimeYear": "75.89%",
     "time": 843,
     "timeDay": 1095,
     "timeWeek": 1279,
@@ -518,7 +518,7 @@
       "2026-12-23": 189,
       "2026-12-24": 769,
       "2026-12-25": 360,
-      "2026-12-26": 5
+      "2026-12-26": 88
     }
   },
   {
@@ -527,11 +527,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.carteevent.com.ico",
     "slug": "carte-event",
     "status": "down",
-    "uptime": "91.36%",
-    "uptimeDay": "78.39%",
+    "uptime": "91.35%",
+    "uptimeDay": "72.60%",
     "uptimeWeek": "74.53%",
     "uptimeMonth": "18.53%",
-    "uptimeYear": "76.20%",
+    "uptimeYear": "76.18%",
     "time": 709,
     "timeDay": 486,
     "timeWeek": 503,
@@ -655,7 +655,7 @@
       "2026-12-23": 77,
       "2026-12-24": 759,
       "2026-12-25": 355,
-      "2026-12-26": 0
+      "2026-12-26": 84
     }
   },
   {
